@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student List</title>
+  <style>
+    /* Reset default styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body{
+        background-color: #a3c6b2;
+    }
+
+    
+   header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: center;
+  color: rgb(14, 14, 14);
+  z-index: 1000;
+  background-color: #07eaff;   
+}
+
+    header img {
+      position: absolute;
+      left: 20px;
+      height: 80px;
+      width: auto;
+    }
+
+    .header-text {
+      text-align: center;
+    }
+    nav {
+      margin-top: 95px;
+      height: 50px;
+      align-items: center;
+      display: flex;
+      background-color: #04121a;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      width: 100%;
+      padding: 10px 0;
+    }
+    nav ul li a {
+      display: block;
+      color: white;
+      text-decoration: none;
+      padding: 10px 15px;
+      font-weight: bold;
+    }
+
+    
+
+    .container {
+        margin-top: 30px;
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+
+    .container h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 26px;
+      color: #0a3e44;
+      border-bottom: 3px solid #0a3e44;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      background: white;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    table th, table td {
+      padding: 12px 15px;
+      text-align: center;
+      border: 1px solid #ddd;
+    }
+
+    table th {
+      background-color: #0a3e44;
+      color: white;
+      font-size: 16px;
+    }
+
+    
+
+    table tr:hover {
+      background-color: #e8f5f5;
+      transition: 0.3s;
+    }
+    img{
+        height: 40px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: black;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      
+      bottom: 0;
+      left: 0;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+ <header>
+    <!-- University Logo -->
+    <img src="/logo.jpeg" alt="pw logo Logo">
+
+    <!-- Heading -->
+    <div class="header-text">
+      <h1>Computer Science Batch</h1>
+      <h2>Student Information System</h2>
+    </div>
+  </header>
+     <nav>
+    <div class="container">
+      <ul>
+        <li><a href="web.html">Home</a></li>
+        
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Content -->
+  <div class="container">
+  
+    <table>
+         <center><h3 style="margin-top: 0; font-size: 30px; color: red; text-decoration: underline;"> Nimcet Student List</h3></center> 
+      <tr>
+        <th>S.N</th>
+        <th>Name</th>
+        <th>UID</th>
+        <th>Profile</th>
+        
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Jay Singh</td>
+        <td>25NIT20120</td>
+        <td><a href="profile1.html"><img src="/profileicon.jpeg" alt=""></a></td>
+       
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Ravi Kumar</td>
+        <td>25NIT20121</td>
+       <td><a href="profile2.html"><img src="/profileicon.jpeg" alt=""></a></td>
+       
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Ananya Sharma</td>
+        <td>25NIT20122</td>
+       <td><a href="profile3.html"><img src="/profileicon.jpeg" alt=""></a></td>
+      
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Saurya Singh</td>
+        <td>25NIT20123</td>
+       <td><a href="profile4.html"><img src="/profileicon.jpeg" alt=""></a></td>
+       
+      </tr>
+       <tr>
+        <td>5</td>
+        <td>muskan Singh</td>
+        <td>25NIT20124</td>
+       <td><a href="profile5.html"><img src="/profileicon.jpeg" alt=""></a></td>
+       
+      </tr>
+      
+    </table>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p> pw© 2025 physics wallah  | Computer Science Department</p>
+  </footer>
+</body>
+</html>

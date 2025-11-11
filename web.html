@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Information System</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background-color: #dcede3;
+      background-size: cover;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: center;
+      color: rgb(3, 3, 3);
+      z-index: 1000;
+      background-color: #07eaff;  
+    }
+
+    header img {
+      position: absolute;
+      left: 20px;
+      height: 80px;
+      width: auto;
+    }
+
+    .header-text {
+      text-align: center;
+    }
+
+    main {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 2fr 1fr; 
+      gap: 20px;
+      margin-top: 120px; 
+      padding: 20px;
+    }
+
+    .side-img {
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    .left {
+      background-image: url("/pw1.jpeg");
+    }
+
+    .right {
+      background-image: url("/pw3.avif");
+    }
+
+    .middle {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 20px;
+      background-image: url("/PW8.avif");
+      background-size: cover;       
+      background-repeat: no-repeat; 
+      background-position: center; 
+    }
+
+    .cu {
+      font-size: 55px;
+      color: red;
+      font-family: 'Dancing Script', cursive;
+      font-weight: bold;
+      text-decoration: underline;
+    }
+
+    .content {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      color: black;
+      max-width: 600px;
+      line-height: 1.6;
+      background: rgba(252, 251, 251, 0);
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    .btn-group {
+      margin-top: 15px;
+    }
+
+    .btn-group a {
+      display: inline-block;
+      margin: 0 10px;
+      padding: 10px 20px;
+      font-size: 18px;
+      text-decoration: none;
+      background-color: #17191b;
+      color: white;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .btn-group a:hover {
+      background-color: #7dbbc0;
+    }
+
+    /* ✅ New Image Section (Instead of Map) */
+    .location-image {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 40px;
+      margin-bottom: 20px;
+    }
+
+    .location-image img {
+      width: 90%;
+      max-width: 1000px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    }
+
+    /* ✅ Footer Section */
+    footer {
+      background-color: #000;
+      color: #fff;
+      text-align: center;
+      padding: 30px 10px;
+    }
+
+    .footer-container {
+      max-width: 1000px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .footer-container h3 {
+      font-size: 22px;
+      margin-bottom: 5px;
+      color: #07eaff;
+    }
+
+    .footer-container p {
+      font-size: 14px;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    .social-icons a {
+      text-decoration: none;
+      color: #07eaff;
+      font-size: 20px;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #ffffff;
+    }
+
+    .copy {
+      border-top: 1px solid #333;
+      margin-top: 10px;
+      padding-top: 8px;
+      font-size: 13px;
+      color: #ccc;
+    }
+  </style>
+
+  <!-- ✅ Font Awesome for Social Icons -->
+  <script src="https://kit.fontawesome.com/a2d9d5e4ef.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <header>
+    <img src="/logo2.jpeg" alt="pw logo Logo">
+
+    <div class="header-text">
+      <h1>Computer Science Batch</h1>
+      <h2>Student Information System</h2>
+    </div>
+  </header>
+
+  <main>
+    <div class="side-img left"></div>
+
+    <div class="middle">
+      <div class="cu">Physics Wallah</div>
+      <div class="content"><strong>
+        Physics Wallah (PW) is a leading Indian EdTech company, founded by Alakh Pandey in 2020 as an online platform for
+        affordable education. It offers courses and study materials for competitive entrance exams like JEE and NEET, as well
+        as school-level education (classes 6-12) and government exams, through its app and YouTube channels. PW is known for its
+        student-centric approach, affordable pricing, and focus on providing quality, accessible education across online, offline,
+        and hybrid modes to millions of students in India.
+      </strong></div>
+      <div class="btn-group">
+        <a href="/studentlist.html">Nimcet Student Profile</a>
+        <a href="/table.html">Registration Form</a>
+      </div>
+    </div>
+
+    <div class="side-img right"></div>
+  </main>
+
+  <!-- ✅ Replaced Map with Image -->
+  <div class="location-image">
+    <img src="/map.jpeg" alt="PW Location Image">
+  </div>
+
+  <!-- ✅ Footer Section -->
+  <footer>
+    <div class="footer-container">
+      <h3>Physics Wallah - Student Portal</h3>
+      <p>Plot No. B-8, Tower A, Noida One, Sector 62, Uttar Pradesh 201309</p>
+      <p>Email: support@pw.live | Phone: +91 7303445588</p>
+
+      <div class="social-icons">
+        <a href="https://www.youtube.com/@PhysicsWallah" target="_blank"><i class="fab fa-youtube"></i></a>
+        <a href="https://www.instagram.com/physicswallah/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://twitter.com/physicswallahap" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.linkedin.com/company/physicswallah/" target="_blank"><i class="fab fa-linkedin"></i></a>
+      </div>
+
+      <div class="copy">
+        © 2025 | Physics Wallah Student Information System | All Rights Reserved
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
